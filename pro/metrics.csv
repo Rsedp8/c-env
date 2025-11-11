@@ -1,0 +1,6 @@
+tick,plants,herbivores,predators,herb_births,pred_births,herb_deaths,pred_deaths,herb_starve,pred_starve,herb_energy_mean,pred_energy_mean,herb_age_mean,pred_age_mean
+1,166,113,35,0,0,0,0,0,0,13.58,29.89,1.00,1.00
+2,124,87,35,0,0,0,0,0,0,13.45,39.26,2.00,2.00
+3,100,72,35,0,0,0,0,0,0,12.75,42.97,3.00,3.00
+4,88,66,35,7,0,0,0,0,0,10.41,45.66,3.77,4.00
+5,72,51,38,2,5,5,2,5,2,10.22,42.21,4.67,4.47
